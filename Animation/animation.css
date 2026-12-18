@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent {
+    height: 600px;
+    border: 2px solid;
+}
+
+.child {
+    height: 100px;
+    width: 100px;
+    border-radius: 300px;
+    background-color: blue;
+    animation: bounce 10s linear 2s infinite;
+}
+
+@keyframes bounce {
+    0% {
+        background-color:blue;
+        margin-left: 0px;
+        margin-top: 0px;
+    }
+
+    25% {
+        background-color: pink;
+        margin-left: 1430px;
+        margin-top: 500px;
+    }
+
+    50% {
+        background-color: red;
+        margin-left: 1430px;
+        margin-top: 0px;
+    }
+
+    75% {
+        background-color: violet;
+        margin-left: 0px;
+        margin-top: 500px;
+    }
+
+    100% {
+        background-color: cornflowerblue;
+        margin-left: 0px;
+        margin-top: 0px;
+    }
+}
+.a {
+    width: 100px;
+    height: 100px;
+    border-radius: 200px;
+    background-color: red;
+    animation: Bounce1 10s linear infinite;
+    margin-top: 250px;
+
+}
+
+.b {
+    width: 100px;
+    height: 100px;
+    border-radius: 200px;
+    background-color: pink;
+    margin-top: 250px;
+    animation: Bounce2 10s linear infinite;
+}
+
+@keyframes Bounce1 {
+    0% {
+        margin-left: 0px;
+    }
+
+    25% {
+        margin-top: 0px;
+        margin-left: 700px;
+    }
+
+    50% {
+        margin-top: 250px;
+        margin-left: 0px;
+    }
+
+    75% {
+        margin-top: 500px;
+        margin-left: 700px;
+    }
+    100%{
+        margin-top: 250px;
+        margin-left: 0px;
+    }
+}
+@keyframes Bounce2{
+0%{
+    margin-right: 0px;
+}
+25%{
+    margin-top: 0px;
+    margin-right: 700px;
+}
+50%{
+    margin-top: 250px;
+    margin-right: 0px;
+}
+75%{
+    margin-top: 500px;
+    margin-right:700px ;
+}
+100%{
+    margin-top: 250px;
+    margin-right: 0px;
+}
+}

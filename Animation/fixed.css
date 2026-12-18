@@ -1,0 +1,19 @@
+.box{
+    height: 250px;
+    width: 350px;
+    background-color: goldenrod;
+    overflow: hidden;
+    border-radius: 8px;
+    position: relative;
+    z-index: -1;
+}
+.circle{
+    background-color: rgb(163, 163, 50);
+    height: 100px;
+    width: 100px;
+    position: absolute;
+    bottom: 180px ;
+    left: 275px;
+    border-radius: 600px;
+   
+}
