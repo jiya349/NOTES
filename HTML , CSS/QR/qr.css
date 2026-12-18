@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #d5e1ef;
+    font-family: sans-serif;
+}
+
+.main {
+    background-color: white;
+    margin: 100px auto;
+    max-width: 320px;
+    border-radius: 20px;
+    padding: 16px 16px 28px 16px;
+    text-align: center;
+}
+
+.img img {
+    border-radius: 10px;
+    width: 100%;
+}
+
+h1 {
+    font-size: 22px;
+
+}
+
+p {
+    font-size: 17px;
+    background-color: white;
+    color: rgba(128, 128, 128, 0.461);
+}

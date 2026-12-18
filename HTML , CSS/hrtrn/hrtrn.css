@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: white;
+    font-family: sans-serif;
+}
+
+.main {
+    overflow-x: hidden;
+    position: sticky;
+    top: 0px;
+    background-color: white;
+}
+
+.A {
+    color: white;
+    background-color: #0163ae;
+    width: 100vw;
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.a {
+    display: flex;
+    align-items: center;
+    margin-left: 400px;
+}
+
+.icon {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    margin-right: 20px;
+}
+
+.NO {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.img {
+    display: flex;
+    height: 50px;
+    margin-top: 20px;
+    margin-left: 50px;
+    transition: 0.3s;
+}
+
+.img :hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.fb {
+    background-color: white;
+    display: flex;
+    align-items: center;
+    box-sizing: border-box;
+    border: 4px solid;
+    border-radius: 5px;
+}
+
+.home {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: all 0.3s;
+}
+
+.home svg {
+    fill: currentColor;
+    transition: fill 0.3s;
+}
+
+.home:hover {
+    color: gray;
+    transform: scale(1.05);
+    text-decoration: underline;
+}
+
+.arrow {
+    transition: 0.3s;
+}
+
+.home:hover .arrow {
+    transform: rotate(180deg);
+
+}
+
+.B {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 25px;
+    margin-left: 250px;
+    margin-right: 20px;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    overflow: hidden;
+    justify-content: space-between;
+}
+
+.Aa {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.up {
+    background-color: #0163ae;
+    padding: 10px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+
+}
+
+.up:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.h {
+    margin-left: 20px;
+    height: 30px;
+}
+
+.box {
+    height: 800px;
+    color: black;
+    border: 2px solid;
+    background-color: pink;
+}
